@@ -1,0 +1,8 @@
+{
+  "name": "Remix Labfix",
+  "description": "Imported from GitHub: Samarth-Kathar/Labfix",
+  "version": "1.0.0",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
